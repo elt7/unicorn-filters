@@ -8,8 +8,6 @@
 ||adservice.google.com^
 ||securepubads.g.doubleclick.net^
 ||adclick.g.doubleclick.net^
-||googletagmanager.com^
-||googletagservices.com^
 ||ad.doubleclick.net^
 ||youtubeadexchange.net^
 ||ads.youtube.com^
@@ -76,7 +74,6 @@
 ||adsafeprotected.com^
 ||connatix.com^
 ||tradedesk.com^
-||moatads.com^
 ||skimresources.com^
 ||gemius.pl^
 ||outbrainimg.com^
@@ -149,7 +146,6 @@
 ||smaato.net^
 ||brightroll.com^
 ||brandmetrics.com^
-||admanmedia.com^
 ||conversantmedia.com^
 ||unrulymedia.com^
 ||plista.com^
@@ -237,11 +233,8 @@
 ||splashrm.com^
 ||stickyadstv.com^
 ||tapdaq.com^
-||taptica.com^
 ||thetradedesk.com^
 ||usemaxserver.de^
 ||videoplaza.com^
 ||vidazoo.com^
-||widespace.com^
 ||xandr.com^
-||zedo.com^
